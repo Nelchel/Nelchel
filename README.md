@@ -15,7 +15,7 @@ Frontend / React / AI tooling / Dev Experience
 ## Projets
 - Stellaris Auditor
 - Recipes
-- EurIA (coming soon)
+- StackSignal (coming soon)
 
 ## Stack
 React • TypeScript • Python • Laravel • Docker • AI • GitHub Actions
