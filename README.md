@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, moi c'est Aurore 👋
 
-<!--
-**Nelchel/Nelchel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Team Lead & Talent Acquisition @ Infomaniak  
+Frontend / React / AI tooling / Dev Experience
 
-Here are some ideas to get you started:
+## Ce que je fais
+- recrutement tech
+- outils IA pour le recrutement
+- side projects
+- React / TypeScript
+- tooling dev
+- Gatsby / performance
+- automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- Stellaris Auditor
+- Recipes
+- EurIA (coming soon)
+
+## Stack
+React • TypeScript • Python • Laravel • Docker • AI • GitHub Actions
+
+## Fun fact
+Je fais aussi famille d’accueil pour chats 🐈
