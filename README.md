@@ -1,42 +1,67 @@
-# Aurore WENTZEL 👋
+# Hi, I'm Aurore 👋
 
-> Team Lead • Talent Acquisition • Builder  
-> React / TypeScript / AI Tooling / Dev Experience
+**Team Lead • Talent Acquisition • Software Engineer**
 
----
+I enjoy building products, improving developer experience and creating tools that solve real-world problems.
 
-## 🚀 Current focus
-
-- AI tools for recruitment
-- Frontend architecture & performance
-- Dev tooling & automation
-- Side projects & product building
-- Gatsby / React ecosystems
+Currently working at **Infomaniak** while building several side projects around AI, mapping and developer tooling.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Current projects
 
-![React](https://img.shields.io/badge/React-20232A?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python)
+### 🐈 Chatlas
+A gamified mobile application to discover, map and catalogue cats around the world.
 
----
+> Flutter • Firebase • Google Maps • Gamification
 
-## 📦 Projects
+### 🧠 StackSignal *(WIP)*
+Experiments around AI-assisted recruitment, developer evaluation and technical interviews.
 
-### ⭐ Stellaris Auditor
-Analytics & reporting tool for Stellaris saves and empires.
+### 🌌 Stellaris Auditor
+Desktop/web tool for analysing Stellaris save files and empire statistics.
 
 ### 🍳 Recipes
 Personal recipe platform built with React & TypeScript.
 
-### 🧠 StackSignal *(WIP)*
-AI-powered recruitment & developer scoring experiments.
+---
+
+## 💻 Tech
+
+### Frontend
+- React
+- TypeScript
+- Flutter
+- Next.js
+- Gatsby
+
+### Backend
+- Firebase
+- Node.js
+- Python
+- REST APIs
+
+### Tools
+- GitHub Actions
+- Docker
+- Google Cloud
+- Firebase
+- Figma
 
 ---
 
-## 📈 GitHub
+## 🌱 Interests
+
+- Artificial Intelligence
+- Developer Experience
+- Recruitment
+- Product Design
+- Mobile Development
+- Open Source
+
+---
+
+## 📈 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=Nelchel&show_icons=true&theme=tokyonight)
 
@@ -44,6 +69,10 @@ AI-powered recruitment & developer scoring experiments.
 
 ---
 
-## 🐈 Fun fact
+## 🐈 About me
 
-I’m also a foster family for rescue cats.
+- 👩‍💻 Team Lead at Infomaniak
+- 💼 Technical recruiter
+- 🐱 Foster family for rescue cats
+- 🇫🇷 Based in France 🇨🇭 Working in Switzerland
+- 🚀 Always building something new
